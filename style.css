@@ -1,0 +1,111 @@
+/*-------------------Seção Tags--------------------------*/
+body {
+    color: #40514E;
+    margin: 0;
+    text-align: center;
+    font-family: "Merriweather", serif;
+}
+
+h1 {
+    font-family: "Sacramento", cursive;
+    line-height: 2;
+    font-size: 5.625rem; /* 16% equivale 5.625em */
+    margin: 0 auto;
+    color: #66BFBF;
+    font-weight: normal;
+    margin-bottom: 10px;
+}
+
+h2 {
+    font-family: "Montserrat", sans-serif;
+    font-size: 2.5rem;
+    color: #66BFBF;
+    font-weight: normal;
+    padding-bottom: 10px;
+    padding-top: 5%;
+}
+
+h3 {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 1.7rem;
+    color: #66BFBF;
+}
+
+p{
+    line-height: 2;
+}
+hr {
+    border: dotted #EAF6F6 6px;
+    border-bottom: none;
+    width: 5%;
+}
+
+a {
+    color: #11999E;
+    font-family: 'Montserrat', sans-serif;
+    margin: 10px 20px;
+    text-decoration: none;
+}
+
+a:hover {
+    color: #EAF6F6;
+}
+/*-------------------Seção Classes--------------------------*/
+.top-container {
+    background-color: #001F3F;
+    position: relative;
+    padding-top: 100px;
+}
+
+.middle-container {
+    margin: 100px auto;
+}
+
+.cerebro-tech-cima {
+    position: absolute;
+    right: 20%;
+    top: 50px;
+}
+
+.cerebro-tech-baixo {
+    position: absolute;
+    right: 70%;
+    bottom: 1%;
+}
+
+
+.skill-row {
+    width: 50%;
+    margin: 100px auto 10px auto;
+    text-align: left;
+    line-height: 2;
+}
+
+.code-img {
+    width: 25%;
+    float: left;
+    margin-right: 30px;
+}
+
+.fazer-img {
+    width: 25%;
+    float: right;
+    margin-right: 30px;
+}
+
+.contact-message {
+    width: 40%;
+    margin: 40px auto 60px;
+    text-align: center;
+}
+
+.bottom-container {
+    background-color: #394867;
+    padding: 50px 0 20px;
+}
+
+.copyright {
+    color: #fff;
+    font-size: 0.75rem;
+    padding: 20px 0;
+}
